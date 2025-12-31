@@ -1,0 +1,123 @@
+.menu-page {
+    padding-top: 100px;
+    background: var(--off-white);
+    min-height: 100vh;
+}
+
+.menu-header {
+    margin-bottom: 2rem;
+}
+
+.menu-header h2 {
+    font-size: 2.5rem;
+    color: var(--text-dark);
+}
+
+/* Diet Toggle Styles */
+.diet-toggle-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.diet-toggle {
+    background: white;
+    padding: 0.5rem;
+    border-radius: 50px;
+    display: flex;
+    gap: 0.5rem;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.toggle-btn {
+    padding: 0.6rem 1.5rem;
+    border: none;
+    background: transparent;
+    border-radius: 25px;
+    font-weight: 600;
+    color: var(--text-gray);
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 0.95rem;
+}
+
+.toggle-btn:hover {
+    color: var(--text-dark);
+    background: rgba(0, 0, 0, 0.03);
+}
+
+.toggle-btn.active {
+    background: var(--text-dark);
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-btn.veg.active {
+    background: #4CAF50;
+    /* Green */
+}
+
+.toggle-btn.non-veg.active {
+    background: #E53935;
+    /* Red */
+}
+
+/* Category Filters */
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 0.5rem 1.2rem;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: 500;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary-yellow);
+    border-color: var(--primary-yellow);
+    color: var(--text-dark);
+    transform: translateY(-2px);
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    padding-bottom: 4rem;
+}
+
+.no-results {
+    text-align: center;
+    grid-column: 1 / -1;
+    color: var(--text-gray);
+    font-size: 1.2rem;
+    padding: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .filters {
+        gap: 0.5rem;
+    }
+
+    .filter-btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+    }
+
+    .toggle-btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+}
